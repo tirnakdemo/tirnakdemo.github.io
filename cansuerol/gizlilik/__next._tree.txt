@@ -8,4 +8,4 @@
 :HL["/cansuerol/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"gizlilik","h":96,"c":"$Q2"}]]
-0:{"b":"L_C9gf3nzyI2e6LUNDBly","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"hVk8l61gcEJPp4egn23t2","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

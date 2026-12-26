@@ -6,4 +6,4 @@
 :HL["/kubra/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"kvkk","h":96,"c":"$Q2"}]]
-0:{"b":"0CuhYWvyTnvA_pz1byfPk","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"3-kuqh0fdoGTKx6kL8MvP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

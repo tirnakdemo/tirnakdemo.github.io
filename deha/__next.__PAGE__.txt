@@ -9,59 +9,61 @@
 9:I[22016,["$2","$8"],""]
 a:I[38412,["$2"],"HomeLock"]
 b:I[49885,["$2"],"PreviewGuard"]
-18:"ViewportBoundary"
-19:I[97367,["$2"],"$18"]
-1a:"MetadataBoundary"
-1b:I[97367,["$2"],"$1a"]
-1c:"$Sreact.suspense"
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"$Sreact.suspense"
 :HL["/deha/_next/static/chunks/1qw1x9c8tgx5n.css","style"]
 :HL["/deha/_next/static/chunks/0-sbeoidfaixk.css","style"]
 :HL["/deha/_next/static/chunks/161xd2by_y9qh.css","style"]
 :HL["/deha/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 d:X
-f:T440,{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Adres neresi?","acceptedAnswer":{"@type":"Answer","text":"Siyavuşpaşa Mahallesi, Mine Sokak No:22, 34180 Bahçelievler."}},{"@type":"Question","name":"Hangi gün ve saatlerde açıksınız?","acceptedAnswer":{"@type":"Answer","text":"Salıdan pazara 09:00 ile gece 00:00 arası. Pazartesi kapalıyız."}},{"@type":"Question","name":"Randevu nasıl alınıyor?","acceptedAnswer":{"@type":"Answer","text":"Formdan hizmeti, günü ve saati seç. Mesaj WhatsApp’ta hazır açılır, göndermen yeterli."}},{"@type":"Question","name":"900 TL’lik fiyat hâlâ geçerli mi?","acceptedAnswer":{"@type":"Answer","text":"Bu fiyat 4 Ekim 2026 kampanya paylaşımımızdan. Protez tırnak, manikür ve kalıcı oje 900 TL, öğrenciye 700 TL yazıyordu. Güncelini WhatsApp’tan sor."}},{"@type":"Question","name":"Desenli bir modelin fiyatını nasıl öğrenirim?","acceptedAnswer":{"@type":"Answer","text":"Modelin fotoğrafını WhatsApp’tan gönder, desenine göre fiyatını söyleyelim."}}]}e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Deha Nail Studio\",\"description\":\"Bahçelievler Siyavuşpaşa’da protez tırnak ve nail art. Salıdan pazara 09:00 ile 00:00 arası açık, pazartesi kapalı.\",\"url\":\"https://tirnakdemo.github.io/deha\",\"telephone\":\"+90 533 016 20 35\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Mine Sokak No:22, Bahçelievler\",\"addressLocality\":\"Bahçelievler\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34180\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":40.99924,\"longitude\":28.85662},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"opens\":\"09:00\",\"closes\":\"00:00\"}],\"priceRange\":\"700-900 TL\",\"currenciesAccepted\":\"TRY\",\"image\":\"https://tirnakdemo.github.io/deha/foto/cicek-puantiye.webp\",\"sameAs\":[\"https://instagram.com/dehanailstudio\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"$f"}}],"$L10"],["$L11","$L12","$L13","$L14","$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$d"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/1qw1x9c8tgx5n.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/deha/_next/static/chunks/0-sbeoidfaixk.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/deha/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/deha/_next/static/chunks/1p-cx14e6eoyq.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable _131C1a_variable light","style":{"--wall":"#f7dedb","--wall-deep":"#efcbc7","--rule":"#d8a7a3","--ink":"#381a18","--quiet":"#6e3d3b","--glow":"#4a2421","--glow-ink":"#fce8e5","--intro-paper":"#4a2421","--intro-ink":"#f9dcd8","--at-radius":"999px","--display-scale":"0.95","--face-display":"var(--font-display), var(--face-body)","--display-track":"-0.015em"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/deha/_next/static/chunks/2g3ws21h4_vt7.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","$L9",null,{"className":"at-link","href":"/#randevu","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$La",null,{}],["$","$Lb",null,{"enabled":false}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#4a2421"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Deha Nail Studio, Bahçelievler tırnak salonu"}],["$","meta","1",{"name":"description","content":"Bahçelievler Siyavuşpaşa’da protez tırnak ve nail art. Salıdan pazara 09:00 ile 00:00 arası açık, pazartesi kapalı."}],["$","meta","2",{"name":"application-name","content":"Deha Nail Studio"}],["$","meta","3",{"name":"author","content":"Deha Nail Studio"}],["$","link","4",{"rel":"manifest","href":"/deha/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Bahçelievler tırnak,Protez tırnak + manikür + kalıcı oje (4 Ekim kampanyası),Öğrenciye: protez tırnak + manikür + kalıcı oje (4 Ekim kampanyası),Nail art"}],["$","meta","6",{"name":"creator","content":"Deha Nail Studio"}],["$","meta","7",{"name":"publisher","content":"Deha Nail Studio"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/deha/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Deha Nail Studio, Bahçelievler"}],["$","meta","12",{"property":"og:description","content":"Kahve çiçek puantiye, açık yeşil leopar, altın kabartma, kiraz kırmızısı ve kar taneli pembe. Modelleri 3B gör, fiyatına bak, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/deha/"}],["$","meta","14",{"property":"og:site_name","content":"Deha Nail Studio"}],["$","meta","15",{"property":"og:locale","content":"tr_TR"}],["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/deha/og-image.jpg"}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}],null]}],"$L29"]}],"p":"$@2a","v":null,"s":"$d"}},"u":"$@2b","b":"WGM0l2VxDa0Go6hKON7qn"}
-2c:"/deha/_next/static/chunks/17310mrkdpw3-.js"
-2d:"/deha/_next/static/chunks/0eq5dtma52vhw.js"
-2e:"/deha/_next/static/chunks/1ft_s6hno7yjc.js"
-2f:"/deha/_next/static/chunks/3yi63gvpwmvxz.js"
-30:I[57298,["$2","$2c","$2d","$2e","$2f"],"Head"]
-31:I[61950,["$2","$2c","$2d","$2e","$2f"],"Stage"]
-32:I[57298,["$2","$2c","$2d","$2e","$2f"],"Prices"]
-33:I[57298,["$2","$2c","$2d","$2e","$2f"],"Works"]
-34:I[57298,["$2","$2c","$2d","$2e","$2f"],"Team"]
-35:I[48224,["$2","$2c","$2d","$2e","$2f"],"TryOn"]
-36:I[20590,["$2","$2c","$2d","$2e","$2f"],"Booking"]
-37:I[57298,["$2","$2c","$2d","$2e","$2f"],"Questions"]
-38:I[57298,["$2","$2c","$2d","$2e","$2f"],"NightFooter"]
-39:I[89751,["$2","$2c","$2d","$2e","$2f"],"ContactBar"]
-3a:I[97367,["$2"],"OutletBoundary"]
-3c:I[27201,["$2"],"IconMark"]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Deha Nail Studio\",\"description\":\"Bahçelievler Siyavuşpaşa’da protez tırnak ve nail art. Salıdan pazara 09:00 ile 00:00 arası açık, pazartesi kapalı.\",\"url\":\"https://tirnakdemo.github.io/deha\",\"telephone\":\"+90 533 016 20 35\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Mine Sokak No:22, Bahçelievler\",\"addressLocality\":\"Bahçelievler\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34180\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":40.99924,\"longitude\":28.85662},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"opens\":\"09:00\",\"closes\":\"00:00\"}],\"priceRange\":\"700-900 TL\",\"currenciesAccepted\":\"TRY\",\"image\":\"https://tirnakdemo.github.io/deha/foto/cicek-puantiye.webp\",\"sameAs\":[\"https://instagram.com/dehanailstudio\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Adres neresi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Siyavuşpaşa Mahallesi, Mine Sokak No:22, 34180 Bahçelievler.\"}},{\"@type\":\"Question\",\"name\":\"Hangi gün ve saatlerde açıksınız?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Salıdan pazara 09:00 ile gece 00:00 arası. Pazartesi kapalıyız.\"}},{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınıyor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Randevu al düğmesine basınca mesaj WhatsApp’ta hazır açılır, göndermen yeterli.\"}},{\"@type\":\"Question\",\"name\":\"900 TL’lik fiyat hâlâ geçerli mi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bu fiyat 4 Ekim 2026 kampanya paylaşımımızdan. Protez tırnak, manikür ve kalıcı oje 900 TL, öğrenciye 700 TL yazıyordu. Güncelini WhatsApp’tan sor.\"}},{\"@type\":\"Question\",\"name\":\"Desenli bir modelin fiyatını nasıl öğrenirim?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Modelin fotoğrafını WhatsApp’tan gönder, desenine göre fiyatını söyleyelim.\"}}]}"}}],"$Lf"],["$L10","$L11","$L12","$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/1qw1x9c8tgx5n.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/deha/_next/static/chunks/0-sbeoidfaixk.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/deha/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/deha/_next/static/chunks/1p-cx14e6eoyq.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable _131C1a_variable light","style":{"--wall":"#f7dedb","--wall-deep":"#efcbc7","--rule":"#d8a7a3","--ink":"#381a18","--quiet":"#6e3d3b","--glow":"#4a2421","--glow-ink":"#fce8e5","--intro-paper":"#4a2421","--intro-ink":"#f9dcd8","--at-radius":"999px","--display-scale":"0.95","--face-display":"var(--font-display), var(--face-body)","--display-track":"-0.015em"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/deha/_next/static/chunks/2g3ws21h4_vt7.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","a",null,{"className":"at-link","href":"https://wa.me/905330162035?text=Merhaba%2C%20randevu%20almak%20istiyorum.","target":"_blank","rel":"noopener noreferrer","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$La",null,{}],["$","$Lb",null,{"enabled":false}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#4a2421"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Deha Nail Studio, Bahçelievler tırnak salonu"}],["$","meta","1",{"name":"description","content":"Bahçelievler Siyavuşpaşa’da protez tırnak ve nail art. Salıdan pazara 09:00 ile 00:00 arası açık, pazartesi kapalı."}],["$","meta","2",{"name":"application-name","content":"Deha Nail Studio"}],["$","meta","3",{"name":"author","content":"Deha Nail Studio"}],["$","link","4",{"rel":"manifest","href":"/deha/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Bahçelievler tırnak,Protez tırnak + manikür + kalıcı oje (4 Ekim kampanyası),Öğrenciye: protez tırnak + manikür + kalıcı oje (4 Ekim kampanyası),Nail art"}],["$","meta","6",{"name":"creator","content":"Deha Nail Studio"}],["$","meta","7",{"name":"publisher","content":"Deha Nail Studio"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/deha/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Deha Nail Studio, Bahçelievler"}],["$","meta","12",{"property":"og:description","content":"Kahve çiçek puantiye, açık yeşil leopar, altın kabartma, kiraz kırmızısı ve kar taneli pembe. Modelleri 3B gör, fiyatına bak, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/deha/"}],["$","meta","14",{"property":"og:site_name","content":"Deha Nail Studio"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29"]}]}],null]}],"$L2a"]}],"p":"$@2b","v":null,"s":"$d"}},"u":"$@2c","b":"SocfPb2dHd9GcqlSuOTCl"}
+2d:"/deha/_next/static/chunks/3mb8u377badqc.js"
+2e:"/deha/_next/static/chunks/1t456p3wa3oha.js"
+2f:"/deha/_next/static/chunks/43gu5lhojlnvs.js"
+30:"/deha/_next/static/chunks/3yi63gvpwmvxz.js"
+31:I[57298,["$2","$2d","$2e","$2f","$30"],"Head"]
+32:I[61950,["$2","$2d","$2e","$2f","$30"],"Stage"]
+33:I[57298,["$2","$2d","$2e","$2f","$30"],"Prices"]
+34:I[57298,["$2","$2d","$2e","$2f","$30"],"Works"]
+35:I[57298,["$2","$2d","$2e","$2f","$30"],"Team"]
+36:I[48224,["$2","$2d","$2e","$2f","$30"],"TryOn"]
+37:I[20590,["$2","$2d","$2e","$2f","$30"],"Booking"]
+38:I[57298,["$2","$2d","$2e","$2f","$30"],"Questions"]
+39:I[57298,["$2","$2d","$2e","$2f","$30"],"NightFooter"]
+3a:I[89751,["$2","$2d","$2e","$2f","$30"],"ContactBar"]
+3b:I[97367,["$2"],"OutletBoundary"]
+3d:I[27201,["$2"],"IconMark"]
 :HL["/deha/_next/static/chunks/2xgu_ntayb-r1.css","style"]
-10:["$","div",null,{"className":"at look-deha","data-layout":"c","data-demo":true,"children":[["$","$L30",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L31",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L32",null,{}],["$","$L33",null,{}],["$","$L34",null,{}],["$","$L35",null,{}],["$","$L36",null,{}],["$","$L37",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L38",null,{}]}],["$","$L39",null,{}]]}]
-11:["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/2xgu_ntayb-r1.css","precedence":"next"}]
-12:["$","script","script-0",{"src":"/deha/_next/static/chunks/17310mrkdpw3-.js","async":true}]
-13:["$","script","script-1",{"src":"/deha/_next/static/chunks/0eq5dtma52vhw.js","async":true}]
-14:["$","script","script-2",{"src":"/deha/_next/static/chunks/1ft_s6hno7yjc.js","async":true}]
-15:["$","script","script-3",{"src":"/deha/_next/static/chunks/3yi63gvpwmvxz.js","async":true}]
-16:["$","$L3a",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
-1d:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
-1e:["$","meta","18",{"property":"og:image:width","content":"1200"}]
-1f:["$","meta","19",{"property":"og:image:height","content":"630"}]
-20:["$","meta","20",{"property":"og:image:alt","content":"Puantiyeli, çiçekli ve altın noktalı kahve tonlu tırnaklar"}]
-21:["$","meta","21",{"property":"og:type","content":"website"}]
-22:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
-23:["$","meta","23",{"name":"twitter:title","content":"Deha Nail Studio, Bahçelievler"}]
-24:["$","meta","24",{"name":"twitter:description","content":"Kahve çiçek puantiye, açık yeşil leopar, altın kabartma, kiraz kırmızısı ve kar taneli pembe. Modelleri 3B gör, fiyatına bak, randevu al."}]
-25:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/deha/og-image.jpg"}]
-26:["$","meta","26",{"name":"twitter:image:alt","content":"Puantiyeli, çiçekli ve altın noktalı kahve tonlu tırnaklar"}]
-27:["$","link","27",{"rel":"icon","href":"/deha/icon.svg?icon.0taf8el5rq2pe.svg","sizes":"any","type":"image/svg+xml"}]
-28:["$","$L3c","28",{}]
-29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+f:["$","div",null,{"className":"at look-deha","data-layout":"c","data-demo":true,"children":[["$","$L31",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L32",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L33",null,{}],["$","$L34",null,{}],["$","$L35",null,{}],["$","$L36",null,{}],["$","$L37",null,{}],["$","$L38",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L39",null,{}]}],["$","$L3a",null,{}]]}]
+10:["$","link","0",{"rel":"stylesheet","href":"/deha/_next/static/chunks/2xgu_ntayb-r1.css","precedence":"next"}]
+11:["$","script","script-0",{"src":"/deha/_next/static/chunks/3mb8u377badqc.js","async":true}]
+12:["$","script","script-1",{"src":"/deha/_next/static/chunks/1t456p3wa3oha.js","async":true}]
+13:["$","script","script-2",{"src":"/deha/_next/static/chunks/43gu5lhojlnvs.js","async":true}]
+14:["$","script","script-3",{"src":"/deha/_next/static/chunks/3yi63gvpwmvxz.js","async":true}]
+15:["$","$L3b",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@3c"}]}]
+1c:["$","meta","15",{"property":"og:locale","content":"tr_TR"}]
+1d:["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/deha/og-image.jpg"}]
+1e:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
+1f:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+20:["$","meta","19",{"property":"og:image:height","content":"630"}]
+21:["$","meta","20",{"property":"og:image:alt","content":"Puantiyeli, çiçekli ve altın noktalı kahve tonlu tırnaklar"}]
+22:["$","meta","21",{"property":"og:type","content":"website"}]
+23:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+24:["$","meta","23",{"name":"twitter:title","content":"Deha Nail Studio, Bahçelievler"}]
+25:["$","meta","24",{"name":"twitter:description","content":"Kahve çiçek puantiye, açık yeşil leopar, altın kabartma, kiraz kırmızısı ve kar taneli pembe. Modelleri 3B gör, fiyatına bak, randevu al."}]
+26:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/deha/og-image.jpg"}]
+27:["$","meta","26",{"name":"twitter:image:alt","content":"Puantiyeli, çiçekli ve altın noktalı kahve tonlu tırnaklar"}]
+28:["$","link","27",{"rel":"icon","href":"/deha/icon.svg?icon.0taf8el5rq2pe.svg","sizes":"any","type":"image/svg+xml"}]
+29:["$","$L3d","28",{}]
+2a:["$","meta",null,{"name":"next-size-adjust","content":""}]
 d:300
-3b:null
-2b:true
+3c:null
+2c:true
 d:C
 c:"$undefined"
-2a:"$undefined"
-17:"$undefined"
+2b:"$undefined"
+16:"$undefined"

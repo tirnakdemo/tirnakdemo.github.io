@@ -9,56 +9,60 @@
 9:I[22016,["$2","$8"],""]
 a:I[21555,["$2"],"HomeLock"]
 b:I[82811,["$2"],"PreviewGuard"]
-17:"ViewportBoundary"
-18:I[97367,["$2"],"$17"]
-19:"MetadataBoundary"
-1a:I[97367,["$2"],"$19"]
-1b:"$Sreact.suspense"
+18:"ViewportBoundary"
+19:I[97367,["$2"],"$18"]
+1a:"MetadataBoundary"
+1b:I[97367,["$2"],"$1a"]
+1c:"$Sreact.suspense"
 :HL["/cilek/_next/static/chunks/1846gkhqbmryt.css","style"]
 :HL["/cilek/_next/static/chunks/0-sbeoidfaixk.css","style"]
 :HL["/cilek/_next/static/chunks/161xd2by_y9qh.css","style"]
 :HL["/cilek/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 d:X
-e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Çilek Nail House\",\"description\":\"Nişantaşı Ferah Sokak’ta protez tırnak, kalıcı oje ve nail art. Her gün 10:00 ile 20:30 arası açık.\",\"url\":\"https://tirnakdemo.github.io/cilek\",\"telephone\":\"+90 507 941 96 04\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Ferah Sok. No:27A\",\"addressLocality\":\"Nişantaşı\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34360\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":41.05337,\"longitude\":28.9911},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"opens\":\"10:00\",\"closes\":\"20:30\"}],\"image\":\"https://tirnakdemo.github.io/cilek/foto/yilbasi-bardak.webp\",\"sameAs\":[\"https://instagram.com/cileknailhouse\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Salon nerede?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ferah Sok. No:27A, Nişantaşı. Posta kodu 34360, Şişli/İstanbul.\"}},{\"@type\":\"Question\",\"name\":\"Hangi saatlerde açıksınız?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Her gün 10:00 ile 20:30 arası.\"}},{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınır?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Randevu al düğmesi Kolay Randevu sayfamızı açar; boş saati oradan seçersin. Sorun olursa WhatsApp’tan yaz.\"}},{\"@type\":\"Question\",\"name\":\"Fiyatı nasıl öğrenirim?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Beğendiğin modeli WhatsApp’tan yazıp sorabilirsin. İstersen 0507 941 96 04’ü de arayabilirsin.\"}},{\"@type\":\"Question\",\"name\":\"Başka şubeniz var mı?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Osmanbey, Şişli şubemiz de var. Telefonu 0542 630 97 77.\"}}]}"}}],"$Lf"],["$L10","$L11","$L12","$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$d"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/1846gkhqbmryt.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/0-sbeoidfaixk.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/cilek/_next/static/chunks/1mrafxhg8at-y.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable ghKFNW_variable light","style":{"--wall":"#fdeef0","--wall-deep":"#f8dbe0","--rule":"#e8b9c1","--ink":"#33040e","--quiet":"#7d2f3e","--glow":"#c10f2c","--glow-ink":"#ffffff","--intro-paper":"#fbe3e6","--intro-ink":"#2a0a12","--at-radius":"14px","--display-scale":"0.64","--face-display":"var(--font-display), var(--face-body)","--display-track":"-0.01em"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/cilek/_next/static/chunks/1qdn_mum8xq4q.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","$L9",null,{"className":"at-link","href":"/#randevu","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$La",null,{}],["$","$Lb",null,{"enabled":false}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#fbe3e6"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Çilek Nail House, Nişantaşı tırnak salonu"}],["$","meta","1",{"name":"description","content":"Nişantaşı Ferah Sokak’ta protez tırnak, kalıcı oje ve nail art. Her gün 10:00 ile 20:30 arası açık."}],["$","meta","2",{"name":"application-name","content":"Çilek Nail House"}],["$","meta","3",{"name":"author","content":"Çilek Nail House"}],["$","link","4",{"rel":"manifest","href":"/cilek/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Nişantaşı tırnak,Protez tırnak,Kalıcı oje,Nail art"}],["$","meta","6",{"name":"creator","content":"Çilek Nail House"}],["$","meta","7",{"name":"publisher","content":"Çilek Nail House"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/cilek/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Çilek Nail House, Nişantaşı"}],["$","meta","12",{"property":"og:description","content":"Yılbaşı seti, turkuaz zebra french, incili bordo french, gümüş ışınlı oval ve gala çiçekli set. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/cilek/"}],["$","meta","14",{"property":"og:site_name","content":"Çilek Nail House"}],["$","meta","15",{"property":"og:locale","content":"tr_TR"}],["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/cilek/og-image.jpg"}],["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","18",{"property":"og:image:width","content":"1200"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],"$L26"]}],"p":"$@27","v":null,"s":"$d"}},"u":"$@28","b":"MCVB9PBtTdYeU2YmCLRxZ"}
-29:"/cilek/_next/static/chunks/2ronvf4c8a4t9.js"
-2a:"/cilek/_next/static/chunks/1zk3uxbo8ec1r.js"
-2b:"/cilek/_next/static/chunks/3m5133o4_-9v7.js"
-2c:"/cilek/_next/static/chunks/3yi63gvpwmvxz.js"
-2d:I[24806,["$2","$29","$2a","$2b","$2c"],"Head"]
-2e:I[54196,["$2","$29","$2a","$2b","$2c"],"Stage"]
-2f:I[24806,["$2","$29","$2a","$2b","$2c"],"Works"]
-30:I[24806,["$2","$29","$2a","$2b","$2c"],"Services"]
-31:I[36647,["$2","$29","$2a","$2b","$2c"],"TryOn"]
-32:I[24806,["$2","$29","$2a","$2b","$2c"],"Questions"]
-33:I[64098,["$2","$29","$2a","$2b","$2c"],"Booking"]
-34:I[24806,["$2","$29","$2a","$2b","$2c"],"Foot"]
-35:I[3325,["$2","$29","$2a","$2b","$2c"],"ContactBar"]
-36:I[97367,["$2"],"OutletBoundary"]
-38:I[27201,["$2"],"IconMark"]
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Çilek Nail House\",\"description\":\"Nişantaşı Ferah Sokak’ta protez tırnak, kalıcı oje ve nail art. Her gün 10:00 ile 20:30 arası açık.\",\"url\":\"https://tirnakdemo.github.io/cilek\",\"telephone\":\"+90 507 941 96 04\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Ferah Sok. No:27A\",\"addressLocality\":\"Nişantaşı\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34360\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":41.05337,\"longitude\":28.9911},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"opens\":\"10:00\",\"closes\":\"20:30\"}],\"image\":\"https://tirnakdemo.github.io/cilek/foto/yilbasi-bardak.webp\",\"sameAs\":[\"https://instagram.com/cileknailhouse\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Salon nerede?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Ferah Sok. No:27A, Nişantaşı. Posta kodu 34360, Şişli/İstanbul.\"}},{\"@type\":\"Question\",\"name\":\"Hangi saatlerde açıksınız?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Her gün 10:00 ile 20:30 arası.\"}},{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınır?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Randevu al düğmesi Kolay Randevu sayfamızı açar; boş saati oradan seçersin. Sorun olursa WhatsApp’tan yaz.\"}},{\"@type\":\"Question\",\"name\":\"Fiyatı nasıl öğrenirim?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Beğendiğin modeli WhatsApp’tan yazıp sorabilirsin. İstersen 0507 941 96 04’ü de arayabilirsin.\"}},{\"@type\":\"Question\",\"name\":\"Başka şubeniz var mı?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Osmanbey, Şişli şubemiz de var. Telefonu 0542 630 97 77.\"}}]}"}}],"$Lf"],["$L10","$L11","$L12","$L13","$L14","$L15"],"$L16"]}],"p":"$@17","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/1846gkhqbmryt.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/0-sbeoidfaixk.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/cilek/_next/static/chunks/1mrafxhg8at-y.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable ghKFNW_variable light","style":{"--wall":"#fdeef0","--wall-deep":"#f8dbe0","--rule":"#e8b9c1","--ink":"#33040e","--quiet":"#7d2f3e","--glow":"#c10f2c","--glow-ink":"#ffffff","--intro-paper":"#fbe3e6","--intro-ink":"#2a0a12","--at-radius":"14px","--display-scale":"0.64","--face-display":"var(--font-display), var(--face-body)","--display-track":"-0.01em"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/cilek/_next/static/chunks/1qdn_mum8xq4q.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","a",null,{"className":"at-link","href":"https://www.kolayrandevu.com/isletme/cilek-beauty","target":"_blank","rel":"noopener noreferrer","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$La",null,{}],["$","$Lb",null,{"enabled":false}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L19",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#fbe3e6"}]]}],["$","$L1b",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1c",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Çilek Nail House, Nişantaşı tırnak salonu"}],["$","meta","1",{"name":"description","content":"Nişantaşı Ferah Sokak’ta protez tırnak, kalıcı oje ve nail art. Her gün 10:00 ile 20:30 arası açık."}],["$","meta","2",{"name":"application-name","content":"Çilek Nail House"}],["$","meta","3",{"name":"author","content":"Çilek Nail House"}],["$","link","4",{"rel":"manifest","href":"/cilek/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Nişantaşı tırnak,Protez tırnak,Kalıcı oje,Nail art"}],["$","meta","6",{"name":"creator","content":"Çilek Nail House"}],["$","meta","7",{"name":"publisher","content":"Çilek Nail House"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/cilek/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Çilek Nail House, Nişantaşı"}],["$","meta","12",{"property":"og:description","content":"Yılbaşı seti, turkuaz zebra french, incili bordo french, gümüş ışınlı oval ve gala çiçekli set. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/cilek/"}],["$","meta","14",{"property":"og:site_name","content":"Çilek Nail House"}],["$","meta","15",{"property":"og:locale","content":"tr_TR"}],["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/cilek/og-image.jpg"}],"$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}],null]}],"$L29"]}],"p":"$@2a","v":null,"s":"$d"}},"u":"$@2b","b":"DIcZUogn2d7nRO11g5qvH"}
+2c:"/cilek/_next/static/chunks/1flymkxdtoupk.js"
+2d:"/cilek/_next/static/chunks/3-kwl34nacupu.js"
+2e:"/cilek/_next/static/chunks/10njgitbln1jr.js"
+2f:"/cilek/_next/static/chunks/3yi63gvpwmvxz.js"
+30:"/cilek/_next/static/chunks/3-h9ru657yk5h.js"
+31:I[24806,["$2","$2c","$2d","$2e","$2f","$30"],"Head"]
+32:I[54196,["$2","$2c","$2d","$2e","$2f","$30"],"Stage"]
+33:I[24806,["$2","$2c","$2d","$2e","$2f","$30"],"Works"]
+34:I[24806,["$2","$2c","$2d","$2e","$2f","$30"],"Services"]
+35:I[36647,["$2","$2c","$2d","$2e","$2f","$30"],"TryOn"]
+36:I[24806,["$2","$2c","$2d","$2e","$2f","$30"],"Questions"]
+37:I[64098,["$2","$2c","$2d","$2e","$2f","$30"],"Booking"]
+38:I[24806,["$2","$2c","$2d","$2e","$2f","$30"],"Foot"]
+39:I[3325,["$2","$2c","$2d","$2e","$2f","$30"],"ContactBar"]
+3a:I[97367,["$2"],"OutletBoundary"]
+3c:I[27201,["$2"],"IconMark"]
 :HL["/cilek/_next/static/chunks/3ty8zjz2y96wr.css","style"]
-f:["$","div",null,{"className":"at look-cilek","data-layout":"c","data-demo":true,"children":[["$","$L2d",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L2e",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L2f",null,{}],["$","$L30",null,{}],["$","$L31",null,{}],["$","$L32",null,{}],["$","$L33",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L34",null,{}]}],["$","$L35",null,{}]]}]
+f:["$","div",null,{"className":"at look-cilek","data-layout":"c","data-demo":true,"children":[["$","$L31",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L32",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L33",null,{}],["$","$L34",null,{}],["$","$L35",null,{}],["$","$L36",null,{}],["$","$L37",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L38",null,{}]}],["$","$L39",null,{}]]}]
 10:["$","link","0",{"rel":"stylesheet","href":"/cilek/_next/static/chunks/3ty8zjz2y96wr.css","precedence":"next"}]
-11:["$","script","script-0",{"src":"/cilek/_next/static/chunks/2ronvf4c8a4t9.js","async":true}]
-12:["$","script","script-1",{"src":"/cilek/_next/static/chunks/1zk3uxbo8ec1r.js","async":true}]
-13:["$","script","script-2",{"src":"/cilek/_next/static/chunks/3m5133o4_-9v7.js","async":true}]
+11:["$","script","script-0",{"src":"/cilek/_next/static/chunks/1flymkxdtoupk.js","async":true}]
+12:["$","script","script-1",{"src":"/cilek/_next/static/chunks/3-kwl34nacupu.js","async":true}]
+13:["$","script","script-2",{"src":"/cilek/_next/static/chunks/10njgitbln1jr.js","async":true}]
 14:["$","script","script-3",{"src":"/cilek/_next/static/chunks/3yi63gvpwmvxz.js","async":true}]
-15:["$","$L36",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
-1c:["$","meta","19",{"property":"og:image:height","content":"630"}]
-1d:["$","meta","20",{"property":"og:image:alt","content":"Yılbaşı desenli uzun badem tırnaklar, elde karton bardak"}]
-1e:["$","meta","21",{"property":"og:type","content":"website"}]
-1f:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
-20:["$","meta","23",{"name":"twitter:title","content":"Çilek Nail House, Nişantaşı"}]
-21:["$","meta","24",{"name":"twitter:description","content":"Yılbaşı seti, turkuaz zebra french, incili bordo french, gümüş ışınlı oval ve gala çiçekli set. Modelleri 3B gör, randevu al."}]
-22:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/cilek/og-image.jpg"}]
-23:["$","meta","26",{"name":"twitter:image:alt","content":"Yılbaşı desenli uzun badem tırnaklar, elde karton bardak"}]
-24:["$","link","27",{"rel":"icon","href":"/cilek/icon.svg?icon.08_0q-x8w_4um.svg","sizes":"any","type":"image/svg+xml"}]
-25:["$","$L38","28",{}]
-26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+15:["$","script","script-4",{"src":"/cilek/_next/static/chunks/3-h9ru657yk5h.js","async":true}]
+16:["$","$L3a",null,{"children":["$","$1c",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+1d:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
+1e:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+1f:["$","meta","19",{"property":"og:image:height","content":"630"}]
+20:["$","meta","20",{"property":"og:image:alt","content":"Yılbaşı desenli uzun badem tırnaklar, elde karton bardak"}]
+21:["$","meta","21",{"property":"og:type","content":"website"}]
+22:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","23",{"name":"twitter:title","content":"Çilek Nail House, Nişantaşı"}]
+24:["$","meta","24",{"name":"twitter:description","content":"Yılbaşı seti, turkuaz zebra french, incili bordo french, gümüş ışınlı oval ve gala çiçekli set. Modelleri 3B gör, randevu al."}]
+25:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/cilek/og-image.jpg"}]
+26:["$","meta","26",{"name":"twitter:image:alt","content":"Yılbaşı desenli uzun badem tırnaklar, elde karton bardak"}]
+27:["$","link","27",{"rel":"icon","href":"/cilek/icon.svg?icon.08_0q-x8w_4um.svg","sizes":"any","type":"image/svg+xml"}]
+28:["$","$L3c","28",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
 d:300
-37:null
-28:true
+3b:null
+2b:true
 d:C
 c:"$undefined"
-27:"$undefined"
-16:"$undefined"
+2a:"$undefined"
+17:"$undefined"

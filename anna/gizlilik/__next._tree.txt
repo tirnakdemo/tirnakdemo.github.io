@@ -8,4 +8,4 @@
 :HL["/anna/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"gizlilik","h":96,"c":"$Q2"}]]
-0:{"b":"Y7kk9LyoPhtSbx1fbYk6S","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"JzweUQ_pHRgw_SGrwT9Lx","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
