@@ -1,0 +1,68 @@
+1:"$Sreact.fragment"
+2:"/cansuerol/_next/static/chunks/1-0bnaq-ztnjl.js"
+3:I[21321,["$2"],"Providers"]
+4:I[39756,["$2"],"default"]
+5:"/cansuerol/_next/static/chunks/17sy7fhci5r-0.js"
+6:I[71741,["$2","$5"],"default"]
+7:I[37457,["$2"],"default"]
+8:"/cansuerol/_next/static/chunks/2-ue40fbvxqhl.js"
+9:I[22016,["$2","$8"],""]
+a:I[71974,["$2"],"HomeLock"]
+b:I[75176,["$2"],"PreviewGuard"]
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"$Sreact.suspense"
+:HL["/cansuerol/_next/static/chunks/2r8icsq2fjdkx.css","style"]
+:HL["/cansuerol/_next/static/chunks/0-sbeoidfaixk.css","style"]
+:HL["/cansuerol/_next/static/chunks/161xd2by_y9qh.css","style"]
+:HL["/cansuerol/_next/static/chunks/35dv9wzbu_xxx.css","style"]
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Cansu Erol Beaute Studio\",\"description\":\"Bakırköy Sakızağacı’nda, İskele Caddesi No:5 A. Protez tırnak, kalıcı oje, french ve nail art. Pazartesiden cumartesiye 10:00 ile 20:00 arası.\",\"url\":\"https://tirnakdemo.github.io/cansuerol\",\"telephone\":\"+90 542 305 61 34\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"İskele Cd. No:5 A\",\"addressLocality\":\"Bakırköy\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34142\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":40.97818,\"longitude\":28.87774},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\"],\"opens\":\"10:00\",\"closes\":\"20:00\"}],\"image\":\"https://tirnakdemo.github.io/cansuerol/foto/bordo-puantiye.webp\",\"sameAs\":[\"https://instagram.com/cansuerolbeaute\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Salon nerede?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Bakırköy’de, Sakızağacı Mahallesi İskele Caddesi No:5 A.\"}},{\"@type\":\"Question\",\"name\":\"Hangi saatlerde açık?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Pazartesiden cumartesiye 10:00 ile 20:00 arası. Pazar günü kapalı.\"}},{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınıyor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Formda hizmeti, günü ve saati seçiyorsun. WhatsApp’ta hazır bir mesaj açılıyor, gönderince talebin bize geliyor.\"}},{\"@type\":\"Question\",\"name\":\"Fiyatı nasıl öğrenirim?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"WhatsApp’tan yaz. İstediğin modelin fotoğrafını da eklersen fiyatı ona göre söyleriz.\"}}]}"}}],"$Lf"],["$L10","$L11","$L12","$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/cansuerol/_next/static/chunks/2r8icsq2fjdkx.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/cansuerol/_next/static/chunks/0-sbeoidfaixk.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/cansuerol/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/cansuerol/_next/static/chunks/1-0bnaq-ztnjl.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable vczsUG_variable light","style":{"--wall":"#ebe7e1","--wall-deep":"#dfdad2","--rule":"#c8c1b6","--ink":"#231d1a","--quiet":"#574f48","--glow":"#541021","--glow-ink":"#f5eee6","--intro-paper":"#d6cec2","--intro-ink":"#3d0a17","--at-radius":"0","--display-scale":"1.1","--face-display":"var(--font-display), var(--face-body)","--display-track":"-0.015em"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/cansuerol/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/cansuerol/_next/static/chunks/17sy7fhci5r-0.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","$L9",null,{"className":"at-link","href":"/#randevu","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/cansuerol/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$La",null,{}],["$","$Lb",null,{"enabled":false}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#d6cec2"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Cansu Erol Beaute Studio, Bakırköy tırnak salonu"}],["$","meta","1",{"name":"description","content":"Bakırköy Sakızağacı’nda, İskele Caddesi No:5 A. Protez tırnak, kalıcı oje, french ve nail art. Pazartesiden cumartesiye 10:00 ile 20:00 arası."}],["$","meta","2",{"name":"application-name","content":"Cansu Erol Beaute Studio"}],["$","meta","3",{"name":"author","content":"Cansu Erol Beaute Studio"}],["$","link","4",{"rel":"manifest","href":"/cansuerol/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Bakırköy tırnak,Protez tırnak,Kalıcı oje,Tırnak bakımı,French,Nail art"}],["$","meta","6",{"name":"creator","content":"Cansu Erol Beaute Studio"}],["$","meta","7",{"name":"publisher","content":"Cansu Erol Beaute Studio"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/cansuerol/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Cansu Erol Beaute Studio, Bakırköy"}],["$","meta","12",{"property":"og:description","content":"Bordo french, inci tozlu french, pastel sarı french, siyah puantiyeli french ve kahve benekli. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/cansuerol/"}],["$","meta","14",{"property":"og:site_name","content":"Cansu Erol Beaute Studio"}],["$","meta","15",{"property":"og:locale","content":"tr_TR"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28"]}]}],null]}],"$L29"]}],"p":"$@2a","v":null,"s":"$d"}},"u":"$@2b","b":"L_C9gf3nzyI2e6LUNDBly"}
+2c:"/cansuerol/_next/static/chunks/2vbwj-63cmh5x.js"
+2d:"/cansuerol/_next/static/chunks/0xeksqzjar5i8.js"
+2e:"/cansuerol/_next/static/chunks/3kiszeuolb91e.js"
+2f:"/cansuerol/_next/static/chunks/0kvxmgf78-eaa.js"
+30:I[45496,["$2","$2c","$2d","$2e","$2f"],"Head"]
+31:I[76638,["$2","$2c","$2d","$2e","$2f"],"Stage"]
+32:I[45496,["$2","$2c","$2d","$2e","$2f"],"Works"]
+33:I[20668,["$2","$2c","$2d","$2e","$2f"],"TryOn"]
+34:I[45496,["$2","$2c","$2d","$2e","$2f"],"Services"]
+35:I[45496,["$2","$2c","$2d","$2e","$2f"],"Questions"]
+36:I[45496,["$2","$2c","$2d","$2e","$2f"],"Address"]
+37:I[42748,["$2","$2c","$2d","$2e","$2f"],"Booking"]
+38:I[45496,["$2","$2c","$2d","$2e","$2f"],"Footer"]
+39:I[78213,["$2","$2c","$2d","$2e","$2f"],"ContactBar"]
+3a:I[97367,["$2"],"OutletBoundary"]
+3c:I[27201,["$2"],"IconMark"]
+:HL["/cansuerol/_next/static/chunks/2xykjno79-0fv.css","style"]
+f:["$","div",null,{"className":"at look-cansuerol","data-layout":"b","data-demo":true,"children":[["$","$L30",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L31",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L32",null,{}],["$","$L33",null,{}],["$","$L34",null,{}],["$","$L35",null,{}],["$","$L36",null,{}],["$","$L37",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L38",null,{}]}],["$","$L39",null,{}]]}]
+10:["$","link","0",{"rel":"stylesheet","href":"/cansuerol/_next/static/chunks/2xykjno79-0fv.css","precedence":"next"}]
+11:["$","script","script-0",{"src":"/cansuerol/_next/static/chunks/2vbwj-63cmh5x.js","async":true}]
+12:["$","script","script-1",{"src":"/cansuerol/_next/static/chunks/0xeksqzjar5i8.js","async":true}]
+13:["$","script","script-2",{"src":"/cansuerol/_next/static/chunks/3kiszeuolb91e.js","async":true}]
+14:["$","script","script-3",{"src":"/cansuerol/_next/static/chunks/0kvxmgf78-eaa.js","async":true}]
+15:["$","$L3a",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+1c:["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/cansuerol/og-image.jpg"}]
+1d:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
+1e:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+1f:["$","meta","19",{"property":"og:image:height","content":"630"}]
+20:["$","meta","20",{"property":"og:image:alt","content":"Beyaz noktalı bordo badem tırnaklar"}]
+21:["$","meta","21",{"property":"og:type","content":"website"}]
+22:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","23",{"name":"twitter:title","content":"Cansu Erol Beaute Studio, Bakırköy"}]
+24:["$","meta","24",{"name":"twitter:description","content":"Bordo french, inci tozlu french, pastel sarı french, siyah puantiyeli french ve kahve benekli. Modelleri 3B gör, randevu al."}]
+25:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/cansuerol/og-image.jpg"}]
+26:["$","meta","26",{"name":"twitter:image:alt","content":"Beyaz noktalı bordo badem tırnaklar"}]
+27:["$","link","27",{"rel":"icon","href":"/cansuerol/icon.svg?icon.2nb3lx10op_gs.svg","sizes":"any","type":"image/svg+xml"}]
+28:["$","$L3c","28",{}]
+29:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+3b:null
+2b:true
+d:C
+c:"$undefined"
+2a:"$undefined"
+16:"$undefined"

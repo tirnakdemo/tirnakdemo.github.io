@@ -1,0 +1,49 @@
+1:"$Sreact.fragment"
+2:"/kubra/_next/static/chunks/0ktz8xc_h029d.js"
+3:I[15240,["$2"],"Providers"]
+4:I[39756,["$2"],"default"]
+5:"/kubra/_next/static/chunks/08p20pttw49mz.js"
+6:I[9705,["$2","$5"],"default"]
+7:I[37457,["$2"],"default"]
+8:"/kubra/_next/static/chunks/2-ue40fbvxqhl.js"
+9:I[22016,["$2","$8"],""]
+a:I[43941,["$2"],"HomeLock"]
+b:I[40841,["$2"],"PreviewGuard"]
+12:I[97367,["$2"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2"],"$18"]
+:HL["/kubra/_next/static/chunks/3lycdsk7nxp5_.css","style"]
+:HL["/kubra/_next/static/chunks/0-sbeoidfaixk.css","style"]
+:HL["/kubra/_next/static/chunks/161xd2by_y9qh.css","style"]
+:HL["/kubra/_next/static/chunks/35dv9wzbu_xxx.css","style"]
+d:X
+10:X
+10:C
+11:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","$L9",null,{"className":"at-link","href":"/#randevu","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/kubra/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}],["$","script","script-0",{"src":"/kubra/_next/static/chunks/2-ue40fbvxqhl.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$d"}}]]
+e:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@f","v":"$10","s":"$d"},"c":"$Q11"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/kubra/_next/static/chunks/3lycdsk7nxp5_.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/kubra/_next/static/chunks/0-sbeoidfaixk.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/kubra/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/kubra/_next/static/chunks/0ktz8xc_h029d.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable light","style":{"--wall":"#eaf1f8","--wall-deep":"#d9e6f2","--rule":"#b7cbe1","--ink":"#0d1436","--quiet":"#414c72","--glow":"#1a2aad","--glow-ink":"#ffffff","--intro-paper":"#c4d8ec","--intro-ink":"#0d1436","--at-radius":"0","--display-scale":"1"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/kubra/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/kubra/_next/static/chunks/08p20pttw49mz.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","$L9",null,{"className":"at-link","href":"/#randevu","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/kubra/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$La",null,{}],["$","$Lb",null,{"enabled":false}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#c4d8ec"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Sayfa bulunamadı | Kübra Melikoğlu Nail Stüdyo"}],["$","meta","1",{"name":"description","content":"Bahçelievler Hürriyet Mahallesi’nde protez tırnak, kalıcı oje ve nail art. Metrobüse 2 dakika. Pazar hariç her gün 10:00 ile 22:00 arası."}],["$","meta","2",{"name":"application-name","content":"Kübra Melikoğlu Nail Stüdyo"}],["$","meta","3",{"name":"author","content":"Kübra Melikoğlu Nail Stüdyo"}],["$","link","4",{"rel":"manifest","href":"/kubra/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Bahçelievler tırnak,Protez tırnak,Kalıcı oje,Nail art,Protez tırnak eğitimi"}],["$","meta","6",{"name":"creator","content":"Kübra Melikoğlu Nail Stüdyo"}],["$","meta","7",{"name":"publisher","content":"Kübra Melikoğlu Nail Stüdyo"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/kubra/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Kübra Melikoğlu Nail Stüdyo, Bahçelievler"}],["$","meta","12",{"property":"og:description","content":"Kırmızı kare küt, mavi kedi gözü, yıldız ve puantiye, kiraz ve leopar ve leopar uç, lila fiyonk. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/kubra/"}],["$","meta","14",{"property":"og:site_name","content":"Kübra Melikoğlu Nail Stüdyo"}],["$","meta","15",{"property":"og:locale","content":"tr_TR"}],["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/kubra/og-image.jpg"}],"$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],"$L26"]}],"p":"$@27","v":null,"s":"$d"}},"u":"$@28","b":"0CuhYWvyTnvA_pz1byfPk"}
+29:I[27201,["$2"],"IconMark"]
+14:null
+1a:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
+1b:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+1c:["$","meta","19",{"property":"og:image:height","content":"630"}]
+1d:["$","meta","20",{"property":"og:image:alt","content":"Uzun badem tırnaklarda koyu mavi french"}]
+1e:["$","meta","21",{"property":"og:type","content":"website"}]
+1f:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","23",{"name":"twitter:title","content":"Kübra Melikoğlu Nail Stüdyo, Bahçelievler"}]
+21:["$","meta","24",{"name":"twitter:description","content":"Kırmızı kare küt, mavi kedi gözü, yıldız ve puantiye, kiraz ve leopar ve leopar uç, lila fiyonk. Modelleri 3B gör, randevu al."}]
+22:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/kubra/og-image.jpg"}]
+23:["$","meta","26",{"name":"twitter:image:alt","content":"Uzun badem tırnaklarda koyu mavi french"}]
+24:["$","link","27",{"rel":"icon","href":"/kubra/icon.svg?icon.20ns799vxcrks.svg","sizes":"any","type":"image/svg+xml"}]
+25:["$","$L29","28",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+28:true
+d:C
+f:"$undefined"
+c:"$undefined"
+27:"$undefined"
+15:"$undefined"

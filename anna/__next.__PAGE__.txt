@@ -1,0 +1,64 @@
+1:"$Sreact.fragment"
+2:"/anna/_next/static/chunks/0p5r82vhopuyi.js"
+3:I[7001,["$2"],"Providers"]
+4:I[39756,["$2"],"default"]
+5:"/anna/_next/static/chunks/3vcjjage7ym51.js"
+6:I[64842,["$2","$5"],"default"]
+7:I[37457,["$2"],"default"]
+8:"/anna/_next/static/chunks/2-ue40fbvxqhl.js"
+9:I[22016,["$2","$8"],""]
+a:I[85585,["$2"],"HomeLock"]
+b:I[31649,["$2"],"PreviewGuard"]
+17:"ViewportBoundary"
+18:I[97367,["$2"],"$17"]
+19:"MetadataBoundary"
+1a:I[97367,["$2"],"$19"]
+1b:"$Sreact.suspense"
+:HL["/anna/_next/static/chunks/3__yw8d68hred.css","style"]
+:HL["/anna/_next/static/chunks/0-sbeoidfaixk.css","style"]
+:HL["/anna/_next/static/chunks/161xd2by_y9qh.css","style"]
+:HL["/anna/_next/static/chunks/35dv9wzbu_xxx.css","style"]
+d:X
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Anna Nail Studio\",\"description\":\"Bakırköy Yenimahalle’de protez tırnak, kalıcı oje, tırnak bakımı ve kedi gözü. Her gün 09:00 ile 22:00 arası açık.\",\"url\":\"https://tirnakdemo.github.io/anna\",\"telephone\":\"+90 538 027 41 11\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Teyyareci Sadık Sk. No:25A\",\"addressLocality\":\"Bakırköy\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34142\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":40.98002,\"longitude\":28.88287},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\",\"Sunday\"],\"opens\":\"09:00\",\"closes\":\"22:00\"}],\"image\":\"https://tirnakdemo.github.io/anna/foto/pembe-cizgiler.webp\",\"sameAs\":[\"https://instagram.com/zaicovaanna90\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Adres neresi?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Yenimahalle, Teyyareci Sadık Sk. No:25A, Bakırköy. Sayfadaki harita bağlantısıyla yol tarifi alabilirsin.\"}},{\"@type\":\"Question\",\"name\":\"Hangi saatlerde açıksınız?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Haftanın her günü 09:00 ile 22:00 arasında.\"}},{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınıyor?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Formu doldurup gönderdiğinde WhatsApp’ta hazır bir mesaj açılır. Mesajı yollaman yeterli, saati oradan netleştiririz.\"}},{\"@type\":\"Question\",\"name\":\"Fiyatı nasıl öğrenirim?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Sitede fiyat listesi yok. Beğendiğin modeli seçip WhatsApp’tan ya da 0538 027 41 11 numarasından sorabilirsin.\"}}]}"}}],"$Lf"],["$L10","$L11","$L12","$L13","$L14"],"$L15"]}],"p":"$@16","v":null,"s":"$d"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/anna/_next/static/chunks/3__yw8d68hred.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/anna/_next/static/chunks/0-sbeoidfaixk.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/anna/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/anna/_next/static/chunks/0p5r82vhopuyi.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable Cq3AWq_variable light","style":{"--wall":"#f6fafd","--wall-deep":"#e7eff7","--rule":"#c9d8e8","--ink":"#10234a","--quiet":"#465779","--glow":"#c23a2b","--glow-ink":"#ffffff","--intro-paper":"#10234a","--intro-ink":"#f6fafd","--at-radius":"14px","--display-scale":"0.86","--face-display":"var(--font-display), var(--face-body)"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$6","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/anna/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/anna/_next/static/chunks/3vcjjage7ym51.js","async":true}]],"template":["$","$L7",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$L9",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","$L9",null,{"className":"at-link","href":"/#randevu","children":"Randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/anna/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$La",null,{}],["$","$Lb",null,{"enabled":false}]]}]}]]}],"p":"$@c","v":null,"s":"$d"},"c":"$Qe"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#10234a"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Anna Nail Studio, Bakırköy tırnak salonu"}],["$","meta","1",{"name":"description","content":"Bakırköy Yenimahalle’de protez tırnak, kalıcı oje, tırnak bakımı ve kedi gözü. Her gün 09:00 ile 22:00 arası açık."}],["$","meta","2",{"name":"application-name","content":"Anna Nail Studio"}],["$","meta","3",{"name":"author","content":"Anna Nail Studio"}],["$","link","4",{"rel":"manifest","href":"/anna/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Bakırköy tırnak,Protez tırnak,Kalıcı oje,Tırnak bakımı,Kedi gözü"}],["$","meta","6",{"name":"creator","content":"Anna Nail Studio"}],["$","meta","7",{"name":"publisher","content":"Anna Nail Studio"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/anna/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Anna Nail Studio, Bakırköy"}],["$","meta","12",{"property":"og:description","content":"Pembe mercan çizgiler, doğal pembe küt, beyaz sim, kırmızı ve sütlü ve lacivert kedi gözü. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/anna/"}],["$","meta","14",{"property":"og:site_name","content":"Anna Nail Studio"}],["$","meta","15",{"property":"og:locale","content":"tr_TR"}],["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/anna/og-image.jpg"}],["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","18",{"property":"og:image:width","content":"1200"}],"$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25"]}]}],null]}],"$L26"]}],"p":"$@27","v":null,"s":"$d"}},"u":"$@28","b":"Y7kk9LyoPhtSbx1fbYk6S"}
+29:"/anna/_next/static/chunks/11inh5-8f11pn.js"
+2a:"/anna/_next/static/chunks/3c106c9rjbfjy.js"
+2b:"/anna/_next/static/chunks/3duc25gccdemb.js"
+2c:"/anna/_next/static/chunks/3yi63gvpwmvxz.js"
+2d:I[98731,["$2","$29","$2a","$2b","$2c"],"Header"]
+2e:I[55472,["$2","$29","$2a","$2b","$2c"],"Stage"]
+2f:I[53036,["$2","$29","$2a","$2b","$2c"],"TryOn"]
+30:I[98731,["$2","$29","$2a","$2b","$2c"],"Works"]
+31:I[98731,["$2","$29","$2a","$2b","$2c"],"Services"]
+32:I[98731,["$2","$29","$2a","$2b","$2c"],"Questions"]
+33:I[50125,["$2","$29","$2a","$2b","$2c"],"Booking"]
+34:I[98731,["$2","$29","$2a","$2b","$2c"],"Address"]
+35:I[89770,["$2","$29","$2a","$2b","$2c"],"ContactBar"]
+36:I[97367,["$2"],"OutletBoundary"]
+38:I[27201,["$2"],"IconMark"]
+:HL["/anna/_next/static/chunks/0l9he1sdnmtg3.css","style"]
+f:["$","div",null,{"className":"at look-anna","data-layout":"a","data-demo":true,"children":[["$","$L2d",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L2e",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L2f",null,{}],["$","$L30",null,{}],["$","$L31",null,{}],["$","$L32",null,{}],["$","$L33",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L34",null,{}]}],["$","$L35",null,{}]]}]
+10:["$","link","0",{"rel":"stylesheet","href":"/anna/_next/static/chunks/0l9he1sdnmtg3.css","precedence":"next"}]
+11:["$","script","script-0",{"src":"/anna/_next/static/chunks/11inh5-8f11pn.js","async":true}]
+12:["$","script","script-1",{"src":"/anna/_next/static/chunks/3c106c9rjbfjy.js","async":true}]
+13:["$","script","script-2",{"src":"/anna/_next/static/chunks/3duc25gccdemb.js","async":true}]
+14:["$","script","script-3",{"src":"/anna/_next/static/chunks/3yi63gvpwmvxz.js","async":true}]
+15:["$","$L36",null,{"children":["$","$1b",null,{"name":"Next.MetadataOutlet","children":"$@37"}]}]
+1c:["$","meta","19",{"property":"og:image:height","content":"630"}]
+1d:["$","meta","20",{"property":"og:image:alt","content":"Badem formunda tırnaklarda pembe, mercan uçlar ve ince beyaz çizgiler"}]
+1e:["$","meta","21",{"property":"og:type","content":"website"}]
+1f:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+20:["$","meta","23",{"name":"twitter:title","content":"Anna Nail Studio, Bakırköy"}]
+21:["$","meta","24",{"name":"twitter:description","content":"Pembe mercan çizgiler, doğal pembe küt, beyaz sim, kırmızı ve sütlü ve lacivert kedi gözü. Modelleri 3B gör, randevu al."}]
+22:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/anna/og-image.jpg"}]
+23:["$","meta","26",{"name":"twitter:image:alt","content":"Badem formunda tırnaklarda pembe, mercan uçlar ve ince beyaz çizgiler"}]
+24:["$","link","27",{"rel":"icon","href":"/anna/icon.svg?icon.1-twrt65kpauo.svg","sizes":"any","type":"image/svg+xml"}]
+25:["$","$L38","28",{}]
+26:["$","meta",null,{"name":"next-size-adjust","content":""}]
+d:300
+37:null
+28:true
+d:C
+c:"$undefined"
+27:"$undefined"
+16:"$undefined"
