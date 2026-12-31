@@ -12,4 +12,4 @@
 :HL["/myn/foto/bordo.webp","image"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"sayfa","t":"d","k":"renkler","s":["gizlilik","kullanim","kvkk"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"X3cQNKLLe3LqIJCYpzlrW","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"uBqjEmYwxdIMpi5uKRscV","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

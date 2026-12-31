@@ -9,70 +9,73 @@
 a:I[22016,["$3","$9"],""]
 b:I[15069,["$3"],"HomeLock"]
 c:I[30038,["$3"],"PreviewGuard"]
-1c:"ViewportBoundary"
-1d:I[97367,["$3"],"$1c"]
-1e:"MetadataBoundary"
-1f:I[97367,["$3"],"$1e"]
-20:"$Sreact.suspense"
+1d:"ViewportBoundary"
+1e:I[97367,["$3"],"$1d"]
+1f:"MetadataBoundary"
+20:I[97367,["$3"],"$1f"]
+21:"$Sreact.suspense"
 :HL["/angel/_next/static/chunks/1qw1x9c8tgx5n.css","style"]
 :HL["/angel/_next/static/chunks/2ef9liqyjnh1y.css","style"]
 :HL["/angel/_next/static/chunks/161xd2by_y9qh.css","style"]
 :HL["/angel/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 2:["$","style",null,{"children":".st-track{height:100vh!important}.sc{height:auto!important}.sc [data-p]{--p:1!important}.sc [data-at]{--d:1!important}.sc-pin{position:relative!important}"}]
 e:X
-f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Angel Beauty\",\"description\":\"Zeytinburnu Sümer Mahallesi’nde protez tırnak, kalıcı oje, manikür, ipek kirpik, lazer epilasyon ve cilt bakımı. Hafta içi 09:00 ile 21:00, cumartesi 10:00 ile 21:00 arası.\",\"url\":\"https://tirnakdemo.github.io/angel\",\"telephone\":\"+90 545 537 03 44\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Şehit Er Davut Baş Sk. No:66/1BB, C1 Blok\",\"addressLocality\":\"Zeytinburnu\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34025\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":40.9892694,\"longitude\":28.8959678},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"21:00\"},{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Saturday\"],\"opens\":\"10:00\",\"closes\":\"21:00\"}],\"image\":\"https://tirnakdemo.github.io/angel/foto/vitrin.webp\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınır?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"WhatsApp’tan randevu al düğmesine bas, mesajın hazır açılır. Telefonla da arayabilirsin.\"}},{\"@type\":\"Question\",\"name\":\"Fiyatlar ne kadar?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Fiyat yapılacak işe göre değişiyor. Listeden hizmete dokun, sorun WhatsApp’ta hazır açılsın.\"}},{\"@type\":\"Question\",\"name\":\"Hangi günler açıksınız?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hafta içi 09:00 ile 21:00, cumartesi 10:00 ile 21:00 arası. Pazar kapalı.\"}}]}"}}],"$L10"],["$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19"],"$L1a"]}],"p":"$@1b","v":null,"s":"$e"}}]]
-0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/angel/_next/static/chunks/1qw1x9c8tgx5n.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/angel/_next/static/chunks/2ef9liqyjnh1y.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/angel/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/angel/_next/static/chunks/0s1wjfun6ngo5.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable _131C1a_variable light","style":{"--wall":"#fff3f6","--wall-deep":"#ffe1ea","--rule":"#f3b9cb","--ink":"#2a0d18","--quiet":"#6f3f50","--glow":"#b8094f","--glow-ink":"#ffffff","--intro-paper":"#17070d","--intro-ink":"#ffe9d0","--at-radius":"14px","--display-scale":"0.95","--face-display":"var(--font-display), var(--face-body)","--display-track":"-0.015em"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","noscript",null,{"children":"$2"}],["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/angel/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/angel/_next/static/chunks/0iqt5cru_5i_p.js","async":true}]],"template":["$","$L8",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$La",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","a",null,{"className":"at-link","href":"https://wa.me/905455370344?text=Merhaba%2C%20randevu%20almak%20istiyorum.","target":"_blank","rel":"noopener noreferrer","children":"WhatsApp’tan randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/angel/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$Lb",null,{}],["$","$Lc",null,{"enabled":false}]]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1d",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#17070d"}]]}],["$","$L1f",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$20",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Angel Beauty, Zeytinburnu tırnak salonu"}],["$","meta","1",{"name":"description","content":"Zeytinburnu Sümer Mahallesi’nde protez tırnak, kalıcı oje, manikür, ipek kirpik, lazer epilasyon ve cilt bakımı. Hafta içi 09:00 ile 21:00, cumartesi 10:00 ile 21:00 arası."}],["$","meta","2",{"name":"application-name","content":"Angel Beauty"}],["$","meta","3",{"name":"author","content":"Angel Beauty"}],["$","link","4",{"rel":"manifest","href":"/angel/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Zeytinburnu tırnak,Manikür,Protez tırnak,Kalıcı oje,İpek kirpik,Lazer epilasyon,Cilt bakımı,EMS bölgesel incelme,G5 masaj"}],["$","meta","6",{"name":"creator","content":"Angel Beauty"}],["$","meta","7",{"name":"publisher","content":"Angel Beauty"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/angel/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Angel Beauty, Zeytinburnu"}],["$","meta","12",{"property":"og:description","content":"Pembe zebra, mor krom, çiçek ve puantiye, neon french ve süt beyazı kirazlı. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/angel/"}],["$","meta","14",{"property":"og:site_name","content":"Angel Beauty"}],"$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e"]}]}],null]}],"$L2f"]}],"p":"$@30","v":null,"s":"$e"}},"u":"$@31","b":"OP8sagXwUPjazSwnD-m2P"}
-32:"/angel/_next/static/chunks/30wx-jisz887_.js"
-33:"/angel/_next/static/chunks/2hg72xz6jl825.js"
-34:"/angel/_next/static/chunks/3o8rlsumnvqgo.js"
-35:I[41888,["$3","$32","$33","$34"],"Head"]
-36:I[99123,["$3","$32","$33","$34"],"Stage"]
-37:I[41888,["$3","$32","$33","$34"],"Door"]
-38:I[41888,["$3","$32","$33","$34"],"Works"]
-39:I[41888,["$3","$32","$33","$34"],"Services"]
-3a:I[18917,["$3","$32","$33","$34"],"TryOn"]
-3b:I[41888,["$3","$32","$33","$34"],"Questions"]
-3c:I[67085,["$3","$32","$33","$34"],"Booking"]
-3d:I[41888,["$3","$32","$33","$34"],"Foot"]
-3e:I[28798,["$3","$32","$33","$34"],"ContactBar"]
-3f:I[97367,["$3"],"OutletBoundary"]
-41:I[27201,["$3"],"IconMark"]
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Angel Beauty\",\"description\":\"Zeytinburnu Sümer Mahallesi’nde protez tırnak, kalıcı oje, manikür, ipek kirpik, lazer epilasyon ve cilt bakımı. Hafta içi 09:00 ile 21:00, cumartesi 10:00 ile 21:00 arası.\",\"url\":\"https://tirnakdemo.github.io/angel\",\"telephone\":\"+90 545 537 03 44\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Şehit Er Davut Baş Sk. No:66/1BB, C1 Blok\",\"addressLocality\":\"Zeytinburnu\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34025\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":40.9892694,\"longitude\":28.8959678},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\"],\"opens\":\"09:00\",\"closes\":\"21:00\"},{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Saturday\"],\"opens\":\"10:00\",\"closes\":\"21:00\"}],\"image\":\"https://tirnakdemo.github.io/angel/foto/vitrin.webp\"}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınır?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"WhatsApp’tan randevu al düğmesine bas, mesajın hazır açılır. Telefonla da arayabilirsin.\"}},{\"@type\":\"Question\",\"name\":\"Fiyatlar ne kadar?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Fiyat yapılacak işe göre değişiyor. Listeden hizmete dokun, sorun WhatsApp’ta hazır açılsın.\"}},{\"@type\":\"Question\",\"name\":\"Hangi günler açıksınız?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hafta içi 09:00 ile 21:00, cumartesi 10:00 ile 21:00 arası. Pazar kapalı.\"}}]}"}}],"$L10"],["$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a"],"$L1b"]}],"p":"$@1c","v":null,"s":"$e"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/angel/_next/static/chunks/1qw1x9c8tgx5n.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/angel/_next/static/chunks/2ef9liqyjnh1y.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/angel/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/angel/_next/static/chunks/0s1wjfun6ngo5.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable _131C1a_variable light","style":{"--wall":"#fff3f6","--wall-deep":"#ffe1ea","--rule":"#f3b9cb","--ink":"#2a0d18","--quiet":"#6f3f50","--glow":"#b8094f","--glow-ink":"#ffffff","--intro-paper":"#17070d","--intro-ink":"#ffe9d0","--at-radius":"14px","--display-scale":"0.95","--face-display":"var(--font-display), var(--face-body)","--display-track":"-0.015em"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","noscript",null,{"children":"$2"}],["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/angel/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/angel/_next/static/chunks/0iqt5cru_5i_p.js","async":true}]],"template":["$","$L8",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$La",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","a",null,{"className":"at-link","href":"https://wa.me/905455370344?text=Merhaba%2C%20randevu%20almak%20istiyorum.","target":"_blank","rel":"noopener noreferrer","children":"WhatsApp’tan randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/angel/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$Lb",null,{}],["$","$Lc",null,{"enabled":false}]]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1e",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#17070d"}]]}],["$","$L20",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$21",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Angel Beauty, Zeytinburnu tırnak salonu"}],["$","meta","1",{"name":"description","content":"Zeytinburnu Sümer Mahallesi’nde protez tırnak, kalıcı oje, manikür, ipek kirpik, lazer epilasyon ve cilt bakımı. Hafta içi 09:00 ile 21:00, cumartesi 10:00 ile 21:00 arası."}],["$","meta","2",{"name":"application-name","content":"Angel Beauty"}],["$","meta","3",{"name":"author","content":"Angel Beauty"}],["$","link","4",{"rel":"manifest","href":"/angel/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Zeytinburnu tırnak,Manikür,Protez tırnak,Kalıcı oje,İpek kirpik,Lazer epilasyon,Cilt bakımı,EMS bölgesel incelme,G5 masaj"}],["$","meta","6",{"name":"creator","content":"Angel Beauty"}],["$","meta","7",{"name":"publisher","content":"Angel Beauty"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/angel/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Angel Beauty, Zeytinburnu"}],["$","meta","12",{"property":"og:description","content":"Pembe zebra, mor krom, çiçek ve puantiye, neon french ve süt beyazı kirazlı. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/angel/"}],["$","meta","14",{"property":"og:site_name","content":"Angel Beauty"}],"$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],"$L30"]}],"p":"$@31","v":null,"s":"$e"}},"u":"$@32","b":"7TG472lHv3uYn5sIeFbum"}
+33:"/angel/_next/static/chunks/30wx-jisz887_.js"
+34:"/angel/_next/static/chunks/2s3abyfhh83xr.js"
+35:"/angel/_next/static/chunks/3o8rlsumnvqgo.js"
+36:I[41888,["$3","$33","$34","$35"],"Head"]
+37:I[99123,["$3","$33","$34","$35"],"Stage"]
+38:I[41888,["$3","$33","$34","$35"],"Door"]
+39:I[41888,["$3","$33","$34","$35"],"Works"]
+3a:I[41888,["$3","$33","$34","$35"],"Services"]
+3b:I[18917,["$3","$33","$34","$35"],"TryOn"]
+3c:I[41888,["$3","$33","$34","$35"],"Questions"]
+3d:I[67085,["$3","$33","$34","$35"],"Booking"]
+3e:I[41888,["$3","$33","$34","$35"],"Foot"]
+3f:I[28798,["$3","$33","$34","$35"],"ContactBar"]
+40:I[12652,["$3","$33","$34","$35"],"Arrivals"]
+41:I[97367,["$3"],"OutletBoundary"]
+43:I[27201,["$3"],"IconMark"]
 :HL["/angel/_next/static/chunks/0je_pw2nxaqo2.css","style"]
 :HL["/angel/_next/static/chunks/3aqjou0r4p-y4.css","style"]
 :HL["/angel/_next/static/chunks/17j1np2qvb-r2.css","style"]
 :HL["/angel/_next/static/chunks/0a5z5uhgbg_r0.css","style"]
 :HL["/angel/_next/static/chunks/3_1lwylcn9-5m.css","style"]
 :HL["/angel/_next/static/chunks/21v6g8mhwfzo5.css","style"]
-10:["$","div",null,{"className":"at look-angel","data-layout":"c","data-demo":true,"children":[["$","$L35",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L36",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L37",null,{}],["$","$L38",null,{}],["$","$L39",null,{}],["$","$L3a",null,{}],["$","$L3b",null,{}],["$","$L3c",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L3d",null,{}]}],["$","$L3e",null,{}]]}]
+:HL["/angel/_next/static/chunks/3ulxs_-t-tm9d.css","style"]
+10:["$","div",null,{"className":"at look-angel","data-layout":"c","data-demo":true,"children":[["$","$L36",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L37",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L38",null,{}],["$","$L39",null,{}],["$","$L3a",null,{}],["$","$L3b",null,{}],["$","$L3c",null,{}],["$","$L3d",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L3e",null,{}]}],["$","$L3f",null,{}],["$","$L40",null,{"of":".at.look-angel .an-works h2, .at.look-angel .an-services-bloom, .at.look-angel .an-services h2, .at.look-angel .an-pane li, .at.look-angel .an-faq h2, .at.look-angel .an-faq details, .at.look-angel #randevu h2, .at.look-angel #randevu .bk-actions > *, .at.look-angel #randevu .bk-submit, .at.look-angel .an-foot-wings, .at.look-angel .an-foot h2"}]]}]
 11:["$","link","0",{"rel":"stylesheet","href":"/angel/_next/static/chunks/0je_pw2nxaqo2.css","precedence":"next"}]
 12:["$","link","1",{"rel":"stylesheet","href":"/angel/_next/static/chunks/3aqjou0r4p-y4.css","precedence":"next"}]
 13:["$","link","2",{"rel":"stylesheet","href":"/angel/_next/static/chunks/17j1np2qvb-r2.css","precedence":"next"}]
 14:["$","link","3",{"rel":"stylesheet","href":"/angel/_next/static/chunks/0a5z5uhgbg_r0.css","precedence":"next"}]
 15:["$","link","4",{"rel":"stylesheet","href":"/angel/_next/static/chunks/3_1lwylcn9-5m.css","precedence":"next"}]
 16:["$","link","5",{"rel":"stylesheet","href":"/angel/_next/static/chunks/21v6g8mhwfzo5.css","precedence":"next"}]
-17:["$","script","script-0",{"src":"/angel/_next/static/chunks/30wx-jisz887_.js","async":true}]
-18:["$","script","script-1",{"src":"/angel/_next/static/chunks/2hg72xz6jl825.js","async":true}]
-19:["$","script","script-2",{"src":"/angel/_next/static/chunks/3o8rlsumnvqgo.js","async":true}]
-1a:["$","$L3f",null,{"children":["$","$20",null,{"name":"Next.MetadataOutlet","children":"$@40"}]}]
-21:["$","meta","15",{"property":"og:locale","content":"tr_TR"}]
-22:["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/angel/og-image.jpg"}]
-23:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
-24:["$","meta","18",{"property":"og:image:width","content":"1200"}]
-25:["$","meta","19",{"property":"og:image:height","content":"630"}]
-26:["$","meta","20",{"property":"og:image:alt","content":"Pembe çiçekler ve beyaz tüyler arasında mor krom sivri tırnaklar"}]
-27:["$","meta","21",{"property":"og:type","content":"website"}]
-28:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
-29:["$","meta","23",{"name":"twitter:title","content":"Angel Beauty, Zeytinburnu"}]
-2a:["$","meta","24",{"name":"twitter:description","content":"Pembe zebra, mor krom, çiçek ve puantiye, neon french ve süt beyazı kirazlı. Modelleri 3B gör, randevu al."}]
-2b:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/angel/og-image.jpg"}]
-2c:["$","meta","26",{"name":"twitter:image:alt","content":"Pembe çiçekler ve beyaz tüyler arasında mor krom sivri tırnaklar"}]
-2d:["$","link","27",{"rel":"icon","href":"/angel/icon.svg?icon.2uhfrb2gdndh1.svg","sizes":"any","type":"image/svg+xml"}]
-2e:["$","$L41","28",{}]
-2f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+17:["$","link","6",{"rel":"stylesheet","href":"/angel/_next/static/chunks/3ulxs_-t-tm9d.css","precedence":"next"}]
+18:["$","script","script-0",{"src":"/angel/_next/static/chunks/30wx-jisz887_.js","async":true}]
+19:["$","script","script-1",{"src":"/angel/_next/static/chunks/2s3abyfhh83xr.js","async":true}]
+1a:["$","script","script-2",{"src":"/angel/_next/static/chunks/3o8rlsumnvqgo.js","async":true}]
+1b:["$","$L41",null,{"children":["$","$21",null,{"name":"Next.MetadataOutlet","children":"$@42"}]}]
+22:["$","meta","15",{"property":"og:locale","content":"tr_TR"}]
+23:["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/angel/og-image.jpg"}]
+24:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
+25:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+26:["$","meta","19",{"property":"og:image:height","content":"630"}]
+27:["$","meta","20",{"property":"og:image:alt","content":"Pembe çiçekler ve beyaz tüyler arasında mor krom sivri tırnaklar"}]
+28:["$","meta","21",{"property":"og:type","content":"website"}]
+29:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","23",{"name":"twitter:title","content":"Angel Beauty, Zeytinburnu"}]
+2b:["$","meta","24",{"name":"twitter:description","content":"Pembe zebra, mor krom, çiçek ve puantiye, neon french ve süt beyazı kirazlı. Modelleri 3B gör, randevu al."}]
+2c:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/angel/og-image.jpg"}]
+2d:["$","meta","26",{"name":"twitter:image:alt","content":"Pembe çiçekler ve beyaz tüyler arasında mor krom sivri tırnaklar"}]
+2e:["$","link","27",{"rel":"icon","href":"/angel/icon.svg?icon.2uhfrb2gdndh1.svg","sizes":"any","type":"image/svg+xml"}]
+2f:["$","$L43","28",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
 e:300
-40:null
-31:true
+42:null
+32:true
 e:C
 d:"$undefined"
-30:"$undefined"
-1b:"$undefined"
+31:"$undefined"
+1c:"$undefined"

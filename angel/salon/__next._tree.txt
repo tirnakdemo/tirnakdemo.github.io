@@ -13,4 +13,4 @@
 :HL["/angel/foto/vitrin.webp","image",{"fetchPriority":"high"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"sayfa","t":"d","k":"salon","s":["gizlilik","kullanim","kvkk"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"OP8sagXwUPjazSwnD-m2P","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"7TG472lHv3uYn5sIeFbum","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

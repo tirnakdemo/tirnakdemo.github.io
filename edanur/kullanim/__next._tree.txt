@@ -1,5 +1,5 @@
 :HL["/edanur/_next/static/chunks/1wne3eicxyb_j.css","style"]
-:HL["/edanur/_next/static/chunks/0-sbeoidfaixk.css","style"]
+:HL["/edanur/_next/static/chunks/2ef9liqyjnh1y.css","style"]
 :HL["/edanur/_next/static/chunks/161xd2by_y9qh.css","style"]
 :HL["/edanur/_next/static/media/2f00a4ea39d11ce3-s.p.2-tm1hd6edjge.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/edanur/_next/static/media/c1b9158d725650fc-s.p.0t4d9turf_6_x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -8,4 +8,4 @@
 :HL["/edanur/_next/static/chunks/35dv9wzbu_xxx.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"kullanim","h":96,"c":"$Q2"}]]
-0:{"b":"cMhNyA--Kpshmccc4xnJM","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"551Z9KJmQrWyWBBjdwWP6","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
