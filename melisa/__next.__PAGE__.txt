@@ -1,0 +1,71 @@
+1:"$Sreact.fragment"
+3:"/melisa/_next/static/chunks/1_zxaqik_vjth.js"
+4:I[59013,["$3"],"Providers"]
+5:I[39756,["$3"],"default"]
+6:"/melisa/_next/static/chunks/3guovdamp0pl_.js"
+7:I[63100,["$3","$6"],"default"]
+8:I[37457,["$3"],"default"]
+9:"/melisa/_next/static/chunks/3zno4ogw6d0jo.js"
+a:I[22016,["$3","$9"],""]
+b:I[48047,["$3"],"HomeLock"]
+c:I[30925,["$3"],"PreviewGuard"]
+10:"/melisa/_next/static/chunks/2dasmi86ki8wd.js"
+11:"/melisa/_next/static/chunks/1y_n6km72tpv7.js"
+12:"/melisa/_next/static/chunks/1qx0n3bu5pce6.js"
+13:"/melisa/_next/static/chunks/18z_ieexfn1z9.js"
+14:I[68748,["$3","$10","$11","$12","$13"],"Head"]
+15:I[71382,["$3","$10","$11","$12","$13"],"Stage"]
+16:I[68748,["$3","$10","$11","$12","$13"],"Portrait"]
+17:I[68748,["$3","$10","$11","$12","$13"],"Sheet"]
+18:I[68748,["$3","$10","$11","$12","$13"],"Services"]
+19:I[92873,["$3","$10","$11","$12","$13"],"TryOn"]
+1a:I[68748,["$3","$10","$11","$12","$13"],"Questions"]
+1b:I[62514,["$3","$10","$11","$12","$13"],"Booking"]
+1c:I[68748,["$3","$10","$11","$12","$13"],"Foot"]
+1d:I[25383,["$3","$10","$11","$12","$13"],"ContactBar"]
+27:"ViewportBoundary"
+28:I[97367,["$3"],"$27"]
+29:"MetadataBoundary"
+2a:I[97367,["$3"],"$29"]
+2b:"$Sreact.suspense"
+:HL["/melisa/_next/static/chunks/3lycdsk7nxp5_.css","style"]
+:HL["/melisa/_next/static/chunks/2ef9liqyjnh1y.css","style"]
+:HL["/melisa/_next/static/chunks/161xd2by_y9qh.css","style"]
+:HL["/melisa/_next/static/chunks/35dv9wzbu_xxx.css","style"]
+:HL["/melisa/_next/static/chunks/31jgxgqnl0yg0.css","style"]
+2:["$","style",null,{"children":".st-track{height:100vh!important}.sc{--p:1!important;height:auto!important}.sc-pin{position:relative!important}"}]
+e:X
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"Melisa Karaaslan\",\"description\":\"Melisa Karaaslan, Zeytinburnu’nda randevulu ve kişiye özel çalışıyor: protez tırnak, ipek kirpik ve kalıcı makyaj.\",\"url\":\"https://tirnakdemo.github.io/melisa\",\"telephone\":\"+90 541 943 28 34\",\"address\":{\"@type\":\"PostalAddress\",\"addressLocality\":\"Zeytinburnu\",\"addressRegion\":\"İstanbul\",\"addressCountry\":\"TR\"},\"image\":\"https://tirnakdemo.github.io/melisa/foto/melisa.webp\",\"sameAs\":[\"https://instagram.com/melisakaraaslanbeauty\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınır?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"WhatsApp’tan randevu al düğmesine bas, mesajın hazır açılır. Melisa randevuyla çalışıyor.\"}},{\"@type\":\"Question\",\"name\":\"Stüdyo nerede?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Zeytinburnu’nda. Adresi WhatsApp’tan sorabilirsin.\"}},{\"@type\":\"Question\",\"name\":\"Hangi hizmetler var?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Protez tırnak, ipek kirpik ve kalıcı makyaj.\"}}]}"}}],["$","div",null,{"className":"at look-melisa","data-layout":"b","data-demo":true,"children":[["$","$L14",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L15",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L16",null,{}],["$","$L17",null,{}],["$","$L18",null,{}],["$","$L19",null,{}],["$","$L1a",null,{}],["$","$L1b",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L1c",null,{}]}],["$","$L1d",null,{}]]}]],[["$","link","0",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/31jgxgqnl0yg0.css","precedence":"next"}],"$L1e","$L1f","$L20","$L21","$L22","$L23","$L24"],"$L25"]}],"p":"$@26","v":null,"s":"$e"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/3lycdsk7nxp5_.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/2ef9liqyjnh1y.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/melisa/_next/static/chunks/1_zxaqik_vjth.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable light","style":{"--wall":"#e4e4e2","--wall-deep":"#d3d3d1","--rule":"#b3b3b0","--ink":"#161616","--quiet":"#4a4a49","--glow":"#7d1220","--glow-ink":"#ffffff","--intro-paper":"#2b2f31","--intro-ink":"#f1f0ed","--at-radius":"0","--display-scale":"1"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","noscript",null,{"children":"$2"}],["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/melisa/_next/static/chunks/3guovdamp0pl_.js","async":true}]],"template":["$","$L8",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$La",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","a",null,{"className":"at-link","href":"https://wa.me/905419432834?text=Merhaba%2C%20randevu%20almak%20istiyorum.","target":"_blank","rel":"noopener noreferrer","children":"WhatsApp’tan randevu al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$Lb",null,{}],["$","$Lc",null,{"enabled":false}]]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L28",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#2b2f31"}]]}],["$","$L2a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$2b",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Melisa Karaaslan, Zeytinburnu tırnak salonu"}],["$","meta","1",{"name":"description","content":"Melisa Karaaslan, Zeytinburnu’nda randevulu ve kişiye özel çalışıyor: protez tırnak, ipek kirpik ve kalıcı makyaj."}],["$","meta","2",{"name":"application-name","content":"Melisa Karaaslan"}],["$","meta","3",{"name":"author","content":"Melisa Karaaslan"}],["$","link","4",{"rel":"manifest","href":"/melisa/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Zeytinburnu tırnak,Protez tırnak,İpek kirpik,Kalıcı makyaj"}],["$","meta","6",{"name":"creator","content":"Melisa Karaaslan"}],["$","meta","7",{"name":"publisher","content":"Melisa Karaaslan"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/melisa/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Melisa Karaaslan, Zeytinburnu"}],["$","meta","12",{"property":"og:description","content":"Bordo kare, uzun nude, gümüş sim, mavi timsah ve lacivert ve altın. Modelleri 3B gör, randevu al."}],["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/melisa/"}],["$","meta","14",{"property":"og:site_name","content":"Melisa Karaaslan"}],["$","meta","15",{"property":"og:locale","content":"tr_TR"}],["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/melisa/og-image.jpg"}],["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}],"$L2c","$L2d","$L2e","$L2f","$L30","$L31","$L32","$L33","$L34","$L35","$L36"]}]}],null]}],"$L37"]}],"p":"$@38","v":null,"s":"$e"}},"u":"$@39","b":"69q0zv23kCuu9tjw_UUe-"}
+3a:I[97367,["$3"],"OutletBoundary"]
+3c:I[27201,["$3"],"IconMark"]
+:HL["/melisa/_next/static/chunks/3aqjou0r4p-y4.css","style"]
+:HL["/melisa/_next/static/chunks/3wnw9oqmnfnb0.css","style"]
+:HL["/melisa/_next/static/chunks/3_1lwylcn9-5m.css","style"]
+1e:["$","link","1",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/3aqjou0r4p-y4.css","precedence":"next"}]
+1f:["$","link","2",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/3wnw9oqmnfnb0.css","precedence":"next"}]
+20:["$","link","3",{"rel":"stylesheet","href":"/melisa/_next/static/chunks/3_1lwylcn9-5m.css","precedence":"next"}]
+21:["$","script","script-0",{"src":"/melisa/_next/static/chunks/2dasmi86ki8wd.js","async":true}]
+22:["$","script","script-1",{"src":"/melisa/_next/static/chunks/1y_n6km72tpv7.js","async":true}]
+23:["$","script","script-2",{"src":"/melisa/_next/static/chunks/1qx0n3bu5pce6.js","async":true}]
+24:["$","script","script-3",{"src":"/melisa/_next/static/chunks/18z_ieexfn1z9.js","async":true}]
+25:["$","$L3a",null,{"children":["$","$2b",null,{"name":"Next.MetadataOutlet","children":"$@3b"}]}]
+2c:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+2d:["$","meta","19",{"property":"og:image:height","content":"630"}]
+2e:["$","meta","20",{"property":"og:image:alt","content":"Gri zeminde uzun, sivri nude tırnaklar"}]
+2f:["$","meta","21",{"property":"og:type","content":"website"}]
+30:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+31:["$","meta","23",{"name":"twitter:title","content":"Melisa Karaaslan, Zeytinburnu"}]
+32:["$","meta","24",{"name":"twitter:description","content":"Bordo kare, uzun nude, gümüş sim, mavi timsah ve lacivert ve altın. Modelleri 3B gör, randevu al."}]
+33:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/melisa/og-image.jpg"}]
+34:["$","meta","26",{"name":"twitter:image:alt","content":"Gri zeminde uzun, sivri nude tırnaklar"}]
+35:["$","link","27",{"rel":"icon","href":"/melisa/icon.svg?icon.25vvcp9oub__8.svg","sizes":"any","type":"image/svg+xml"}]
+36:["$","$L3c","28",{}]
+37:["$","meta",null,{"name":"next-size-adjust","content":""}]
+e:300
+3b:null
+39:true
+e:C
+d:"$undefined"
+38:"$undefined"
+26:"$undefined"

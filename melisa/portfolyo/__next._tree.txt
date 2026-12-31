@@ -1,0 +1,11 @@
+:HL["/melisa/_next/static/chunks/3lycdsk7nxp5_.css","style"]
+:HL["/melisa/_next/static/chunks/2ef9liqyjnh1y.css","style"]
+:HL["/melisa/_next/static/chunks/161xd2by_y9qh.css","style"]
+:HL["/melisa/_next/static/media/c1b9158d725650fc-s.p.0t4d9turf_6_x.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/melisa/_next/static/media/c50b0495a1ff0f08-s.p.2sla2yow9-9p_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/melisa/_next/static/chunks/31jgxgqnl0yg0.css","style"]
+:HL["/melisa/_next/static/chunks/3wnw9oqmnfnb0.css","style"]
+:HL["/melisa/_next/static/chunks/35dv9wzbu_xxx.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":{"n":"sayfa","t":"d","k":"portfolyo","s":["gizlilik","kullanim","kvkk"]},"h":131168,"c":"$Q2"}]]
+0:{"b":"69q0zv23kCuu9tjw_UUe-","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

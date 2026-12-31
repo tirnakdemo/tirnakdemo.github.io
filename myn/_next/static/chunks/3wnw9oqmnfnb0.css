@@ -1,0 +1,1 @@
+.sc{--p:0;height:calc(var(--len) * 100vh);height:calc(var(--len) * 100lvh);position:relative}.sc-pin{height:100vh;height:100lvh;position:sticky;top:0;overflow:clip}.sc-safe{height:100vh;height:100svh;position:absolute;inset:0 0 auto}@media (prefers-reduced-motion:reduce){.sc{height:auto;--p:1!important}.sc-pin{position:relative}}

@@ -1,0 +1,78 @@
+1:"$Sreact.fragment"
+3:"/ayt/_next/static/chunks/119jih31fpd3g.js"
+4:I[49632,["$3"],"Providers"]
+5:I[39756,["$3"],"default"]
+6:"/ayt/_next/static/chunks/0ussytkf-ajin.js"
+7:I[22132,["$3","$6"],"default"]
+8:I[37457,["$3"],"default"]
+9:"/ayt/_next/static/chunks/3zno4ogw6d0jo.js"
+a:I[22016,["$3","$9"],""]
+b:I[64446,["$3"],"HomeLock"]
+c:I[38970,["$3"],"PreviewGuard"]
+1b:"ViewportBoundary"
+1c:I[97367,["$3"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$3"],"$1d"]
+1f:"$Sreact.suspense"
+:HL["/ayt/_next/static/chunks/3__yw8d68hred.css","style"]
+:HL["/ayt/_next/static/chunks/2ef9liqyjnh1y.css","style"]
+:HL["/ayt/_next/static/chunks/161xd2by_y9qh.css","style"]
+:HL["/ayt/_next/static/chunks/35dv9wzbu_xxx.css","style"]
+2:["$","style",null,{"children":".st-track{height:100vh!important}.sc{--p:1!important;height:auto!important}.sc-pin{position:relative!important}"}]
+e:X
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[[["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"NailSalon\",\"name\":\"AYT Beauty Nail\",\"description\":\"Zeytinburnu Cevizlibağ’da protez tırnak, jel uzatma, kalıcı oje, manikür ve pedikür. Öğrenciye ayrı fiyat. Pazartesiden cumartesiye 09:45 ile 20:00 arası.\",\"url\":\"https://tirnakdemo.github.io/ayt\",\"telephone\":\"+90 535 628 70 88\",\"address\":{\"@type\":\"PostalAddress\",\"streetAddress\":\"Teyyareci Sami Sk. No:2/G, Beyaz Rezidans 1\",\"addressLocality\":\"Zeytinburnu\",\"addressRegion\":\"İstanbul\",\"postalCode\":\"34010\",\"addressCountry\":\"TR\"},\"geo\":{\"@type\":\"GeoCoordinates\",\"latitude\":41.0162116,\"longitude\":28.9054828},\"openingHoursSpecification\":[{\"@type\":\"OpeningHoursSpecification\",\"dayOfWeek\":[\"Monday\",\"Tuesday\",\"Wednesday\",\"Thursday\",\"Friday\",\"Saturday\"],\"opens\":\"09:45\",\"closes\":\"20:00\"}],\"priceRange\":\"200-2160 TL\",\"currenciesAccepted\":\"TRY\",\"image\":\"https://tirnakdemo.github.io/ayt/foto/leopar.webp\",\"sameAs\":[\"https://instagram.com/aytbeautynail\"]}"}}],["$","script",null,{"type":"application/ld+json","dangerouslySetInnerHTML":{"__html":"{\"@context\":\"https://schema.org\",\"@type\":\"FAQPage\",\"mainEntity\":[{\"@type\":\"Question\",\"name\":\"Randevu nasıl alınır?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Kolay Randevu’dan al düğmesine bas, hizmeti ve boş saati orada seç. Sorun varsa WhatsApp’tan yazabilirsin.\"}},{\"@type\":\"Question\",\"name\":\"Öğrenciye indirim var mı?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Evet. Protez tırnak ve kalıcı oje öğrenciye 1.200 TL, jel bakım ve kalıcı oje 1.100 TL.\"}},{\"@type\":\"Question\",\"name\":\"Salon nerede?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Cevizlibağ’da, Beyaz Rezidans 1’de. Yeni Yüzyıl Üniversitesi’nin arkasında.\"}},{\"@type\":\"Question\",\"name\":\"Pazar açık mısınız?\",\"acceptedAnswer\":{\"@type\":\"Answer\",\"text\":\"Hayır, pazar günleri kapalı. Diğer günler 09:45 ile 20:00 arası açık.\"}}]}"}}],"$L10"],["$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$e"}}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/3__yw8d68hred.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/2ef9liqyjnh1y.css","precedence":"next"}],["$","link","2",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/161xd2by_y9qh.css","precedence":"next"}],["$","script","script-0",{"src":"/ayt/_next/static/chunks/119jih31fpd3g.js","async":true}]],["$","html",null,{"lang":"tr","className":"um2wVW_variable Cq3AWq_variable light","style":{"--wall":"#120c0b","--wall-deep":"#1c1311","--rule":"#3d2c27","--ink":"#f6ece4","--quiet":"#bfaea2","--glow":"#d9a35b","--glow-ink":"#1a0f0a","--intro-paper":"#0c0807","--intro-ink":"#f6ece4","--at-radius":"0","--display-scale":"0.86","--face-display":"var(--font-display), var(--face-body)","--scheme":"dark"},"suppressHydrationWarning":true,"children":["$","body",null,{"className":"font-body antialiased","children":[["$","noscript",null,{"children":"$2"}],["$","a",null,{"href":"#main-content","className":"skip-link","children":"Ana içeriğe atla"}],["$","div",null,{"className":"at-demo-bar","role":"region","aria-label":"Demo bildirimi","children":"Bu site bir demodur, salonun resmi sitesi değildir. Bilgileri salondan teyit et."}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$7","errorStyles":[["$","link","0",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]],"errorScripts":[["$","script","script-0",{"src":"/ayt/_next/static/chunks/0ussytkf-ajin.js","async":true}]],"template":["$","$L8",null,{}],"notFound":[["$","main",null,{"id":"main-content","className":"at pg","children":["$","div",null,{"className":"at-wrap pg-scene","children":["$","div",null,{"className":"pg-copy","children":[["$","h1",null,{"className":"at-display","children":"Sayfa bulunamadı"}],["$","p",null,{"children":"Aradığın sayfa taşınmış ya da hiç olmamış. Adresi kontrol et ya da ana sayfadan devam et."}],["$","div",null,{"className":"pg-actions","children":[["$","$La",null,{"className":"at-btn","href":"/","children":"Ana sayfaya dön"}],["$","a",null,{"className":"at-link","href":"https://www.kolayrandevu.com/isletme/ayt-beauty-nail","target":"_blank","rel":"noopener noreferrer","children":"Kolay Randevu’dan al"}]]}]]}]}]}],[["$","link","0",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/35dv9wzbu_xxx.css","precedence":"next"}]]]}]}],["$","$Lb",null,{}],["$","$Lc",null,{"enabled":false}]]}]}]]}],"p":"$@d","v":null,"s":"$e"},"c":"$Qf"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, maximum-scale=5"}],["$","meta","2",{"name":"theme-color","content":"#0c0807"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"AYT Beauty Nail, Zeytinburnu tırnak salonu"}],["$","meta","1",{"name":"description","content":"Zeytinburnu Cevizlibağ’da protez tırnak, jel uzatma, kalıcı oje, manikür ve pedikür. Öğrenciye ayrı fiyat. Pazartesiden cumartesiye 09:45 ile 20:00 arası."}],["$","meta","2",{"name":"application-name","content":"AYT Beauty Nail"}],["$","meta","3",{"name":"author","content":"AYT Beauty Nail"}],["$","link","4",{"rel":"manifest","href":"/ayt/manifest.webmanifest"}],["$","meta","5",{"name":"keywords","content":"tırnak salonu,nail art,Zeytinburnu tırnak,Protez Tırnak+Manikür+Kalıcı Oje,Jel Uzatma+Manikür+Kalıcı Oje,Protez / Jel Tırnak Bakımı (Yenileme),Öğrenci Jel Bakım+Kalıcı Oje,Protez / Jel / Kalıcı Oje Çıkarma,Tek Tırnak Protez Tamir,10 Tırnak Nail Art Çizim (Ek Süre İçin),Islak Klasik Manikür,Kuru Pedikür (Topuksuz)"}],["$","meta","6",{"name":"creator","content":"AYT Beauty Nail"}],["$","meta","7",{"name":"publisher","content":"AYT Beauty Nail"}],["$","meta","8",{"name":"robots","content":"noindex, nofollow, noarchive, noai, noimageai"}],["$","link","9",{"rel":"canonical","href":"https://tirnakdemo.github.io/ayt/"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"AYT Beauty Nail, Zeytinburnu"}],["$","meta","12",{"property":"og:description","content":"Bordo ve leopar, buz mavisi simli uç, vişne dal, kristal ve beyaz çiçek ve gün batımı. Modelleri 3B gör, fiyatına bak, randevu al."}],"$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b","$L2c","$L2d","$L2e","$L2f"]}]}],null]}],"$L30"]}],"p":"$@31","v":null,"s":"$e"}},"u":"$@32","b":"ZB5Br6pYnqzDT5YfnXozN"}
+33:"/ayt/_next/static/chunks/10ul7kujt1p28.js"
+34:"/ayt/_next/static/chunks/30gm_ieph11ox.js"
+35:"/ayt/_next/static/chunks/18z_ieexfn1z9.js"
+36:"/ayt/_next/static/chunks/0czwvlhb_a579.js"
+37:"/ayt/_next/static/chunks/1jetl533hxa3u.js"
+38:I[17887,["$3","$33","$34","$35","$36","$37"],"Header"]
+39:I[38904,["$3","$33","$34","$35","$36","$37"],"Stage"]
+3a:I[17887,["$3","$33","$34","$35","$36","$37"],"Closeup"]
+3b:I[17887,["$3","$33","$34","$35","$36","$37"],"Works"]
+3c:I[89039,["$3","$33","$34","$35","$36","$37"],"TryOn"]
+3d:I[17887,["$3","$33","$34","$35","$36","$37"],"Prices"]
+3e:I[17887,["$3","$33","$34","$35","$36","$37"],"Questions"]
+3f:I[17887,["$3","$33","$34","$35","$36","$37"],"Randevu"]
+40:I[17887,["$3","$33","$34","$35","$36","$37"],"Address"]
+41:I[24627,["$3","$33","$34","$35","$36","$37"],"ContactBar"]
+42:I[97367,["$3"],"OutletBoundary"]
+44:I[27201,["$3"],"IconMark"]
+:HL["/ayt/_next/static/chunks/440fyr90yg9jx.css","style"]
+:HL["/ayt/_next/static/chunks/3wnw9oqmnfnb0.css","style"]
+:HL["/ayt/_next/static/chunks/3_1lwylcn9-5m.css","style"]
+10:["$","div",null,{"className":"at look-ayt","data-layout":"a","data-demo":true,"children":[["$","$L38",null,{}],["$","main",null,{"id":"main-content","children":[["$","$L39",null,{}],["$","div",null,{"className":"at-sheet","children":[["$","$L3a",null,{}],["$","$L3b",null,{}],["$","$L3c",null,{}],["$","$L3d",null,{}],["$","$L3e",null,{}],["$","$L3f",null,{}]]}]]}],["$","div",null,{"className":"at-sheet","children":["$","$L40",null,{}]}],["$","$L41",null,{}]]}]
+11:["$","link","0",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/440fyr90yg9jx.css","precedence":"next"}]
+12:["$","link","1",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/3wnw9oqmnfnb0.css","precedence":"next"}]
+13:["$","link","2",{"rel":"stylesheet","href":"/ayt/_next/static/chunks/3_1lwylcn9-5m.css","precedence":"next"}]
+14:["$","script","script-0",{"src":"/ayt/_next/static/chunks/10ul7kujt1p28.js","async":true}]
+15:["$","script","script-1",{"src":"/ayt/_next/static/chunks/30gm_ieph11ox.js","async":true}]
+16:["$","script","script-2",{"src":"/ayt/_next/static/chunks/18z_ieexfn1z9.js","async":true}]
+17:["$","script","script-3",{"src":"/ayt/_next/static/chunks/0czwvlhb_a579.js","async":true}]
+18:["$","script","script-4",{"src":"/ayt/_next/static/chunks/1jetl533hxa3u.js","async":true}]
+19:["$","$L42",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@43"}]}]
+20:["$","meta","13",{"property":"og:url","content":"https://tirnakdemo.github.io/ayt/"}]
+21:["$","meta","14",{"property":"og:site_name","content":"AYT Beauty Nail"}]
+22:["$","meta","15",{"property":"og:locale","content":"tr_TR"}]
+23:["$","meta","16",{"property":"og:image","content":"https://tirnakdemo.github.io/ayt/og-image.jpg"}]
+24:["$","meta","17",{"property":"og:image:type","content":"image/jpeg"}]
+25:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+26:["$","meta","19",{"property":"og:image:height","content":"630"}]
+27:["$","meta","20",{"property":"og:image:alt","content":"Bordo ve leopar desenli badem tırnaklar"}]
+28:["$","meta","21",{"property":"og:type","content":"website"}]
+29:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+2a:["$","meta","23",{"name":"twitter:title","content":"AYT Beauty Nail, Zeytinburnu"}]
+2b:["$","meta","24",{"name":"twitter:description","content":"Bordo ve leopar, buz mavisi simli uç, vişne dal, kristal ve beyaz çiçek ve gün batımı. Modelleri 3B gör, fiyatına bak, randevu al."}]
+2c:["$","meta","25",{"name":"twitter:image","content":"https://tirnakdemo.github.io/ayt/og-image.jpg"}]
+2d:["$","meta","26",{"name":"twitter:image:alt","content":"Bordo ve leopar desenli badem tırnaklar"}]
+2e:["$","link","27",{"rel":"icon","href":"/ayt/icon.svg?icon.2ylrsoan25qcs.svg","sizes":"any","type":"image/svg+xml"}]
+2f:["$","$L44","28",{}]
+30:["$","meta",null,{"name":"next-size-adjust","content":""}]
+e:300
+43:null
+32:true
+e:C
+d:"$undefined"
+31:"$undefined"
+1a:"$undefined"
